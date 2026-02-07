@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["import"],
+  "env": {
+    "builtin": true
+  },
+  "categories": {
+    "correctness": "off"
+  },
+  "rules": {
+    "import/no-named-as-default": "error"
+  },
+}
